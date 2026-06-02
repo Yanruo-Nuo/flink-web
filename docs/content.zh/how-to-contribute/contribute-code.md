@@ -235,17 +235,19 @@ Flink 中的代码更改将通过 [GitHub pull request](https://help.github.com/
 
 审核完成后，代码将由 Flink 的 committer 合并。Jira 工单将在合并之后关闭。
 
-## AI-assisted Contributions
+<a name="AI-assisted Contributions"></a>
 
-Contributions created or assisted by AI tools are welcome under the same review standards as human-written code. If you used AI tooling:
+## AI辅助贡献
 
-- Disclose AI usage by checking the AI disclosure checkbox in the pull request template and adding a `Generated-by: <Tool Name and Version>` trailer to each commit, per the [ASF Generative Tooling Guidance](https://www.apache.org/legal/generative-tooling.html).
-- Make sure you understand the design, code, and tests well enough to explain and debug them during review. If a reviewer asks about an edge case or a subtle choice, you should be able to answer without rereading the diff.
-- Treat AI output as a draft. Run the tests, read the logic, and check the behaviour yourself before submitting; do not rely on the model's claim that something works.
-- Only submit a pull request when you would merge it yourself. Reviewers should spend their time on the change, not on polishing AI-generated scaffolding, unedited prose, tests that do not exercise the behaviour, or padded commit messages.
+我们欢迎使用 AI 工具创建或辅助的贡献，审核标准与人工编写的代码相同。如果你使用了 AI 工具 ：
 
-Jira issues and pull requests that do not meet these expectations may be closed by committers. For Jira, this most often means bug reports without a concrete reproducer or feature proposals without a clear use case; for pull requests, the criteria above. If you are unsure whether your contribution is ready, ask on the [Dev mailing list]({{< relref "community" >}}#mailing-lists) before opening it.
+- 提交 pull request 时请勾选 AI disclosure，并添加`Generated-by: <Tool Name and Version>`尾注，具体请参考 [ASF Generative Tooling Guidance](https://www.apache.org/legal/generative-tooling.html)。
+- 确保你对设计、代码、测试献有充分的了解，能够在审阅的过程中进行解释和调试。如果审核人员询问具体细节，你能够在不重新阅读 diff 的情况下进行回答。
+- AI的输出是一个草稿，在提交前需要进行测试、阅读逻辑并检查行为；对模型生成的某些功能正常工作的声明需要持怀疑态度。
+- 只有当你愿意合并 pull request 时，才应该提交它。审核人员的时间应该花在审查变更本身，而不是打磨 AI 生成的脚手架代码、未编辑的文本、没有实际测试行为的测试用例或冗余的提交信息。
 
-See [AGENTS.md](https://github.com/apache/flink/blob/master/AGENTS.md) in the main Flink repository for the full guidance, including module-level conventions for AI coding agents.
+不符合上述预期的 Jira issue 和 pull request 可能会被 committer 关闭。对于 Jira ，原因可能是缺少可复现性的 bug 日志或者没有功能提议没有明确的使用示例。 pull request 同理。如果你不确定你的贡献是否有效，请在 pull request 之前通过 [Dev mailing list]({{< relref "community" >}}#mailing-lists) 进行询问。
+
+请查看 [AGENTS.md](https://github.com/apache/flink/blob/master/AGENTS.md) 获取完整的参考指南，包括 AI coding agents 的模块级约定等详情信息。
 
 
